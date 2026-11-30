@@ -2,6 +2,7 @@ name: TrevVM CodeQL Configuration
 
 disable-default-queries: false
 
+queries:
   - uses: security-extended
 
 
