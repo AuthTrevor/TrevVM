@@ -12,8 +12,8 @@ If you already installed TrevVM and don't know how to start it, you can run this
 This will run TrevVM without any interruptions, as long as you ran the correct commands to install it. (as shown in README.md)
 
 ## Recommendations 🤫
-- Enable browser acceleration when needed.
-- Pick Cinnamon, fastest Linux desktop near windows.
+- Enable browser acceleration when possible.
+- Pick Cinnamon, fastest Linux desktop similar to windows.
 - Pick all the apps you are gonna use, don't select all because of lag.
 - Check our wiki for any questions you may have.
 - Pick your codespaces server location, your codespaces server has a unique IP, used for a no-logs, private chosen proxy location.
