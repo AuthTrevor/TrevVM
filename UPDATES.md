@@ -5,9 +5,9 @@ You can update by running the following in your terminal.
 git pull
 ```
 ## Already Installed 🥵
-If you already installed TrevVM and don't know how to start it, you can run this. (ignore the plus)
-```diff
-+ docker start TrevVM
+If you already installed TrevVM and don't know how to start it, you can run this.
+```
+docker start TrevVM
 ```
 This will run TrevVM without any interruptions, as long as you ran the correct commands to install it. (as shown in README.md)
 
