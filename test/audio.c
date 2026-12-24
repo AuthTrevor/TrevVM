@@ -50,6 +50,6 @@ int main(void) {
     }
 
     fclose(f);
-    puts("Created audio.wav");
+    puts("Successfully Created audio.wav");
     return 0;
 }
