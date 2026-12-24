@@ -3,7 +3,7 @@ setlocal
 
 where wsl.exe >nul 2>nul
 if errorlevel 1 (
-    echo WSL is required but was not found.
+    echo WSL is required but wasn't found.
     exit /b 1
 )
 
