@@ -22,12 +22,15 @@ sudo apt update; ^
 sudo apt install -y jq; ^
 mkdir -p Save; ^
 cp -r TrevVM/root/config/* Save/; ^
+TREVVM_PASSWORD=$(python3 -c 'import secrets; print(secrets.token_urlsafe(18))'); ^
+if [ -z \"$TREVVM_PASSWORD\" ]; then echo Failed to generate TrevVM password.; exit 1; fi; ^
 if jq -e '.enablekvm == true' TrevVM/options.json >/dev/null; then ^
-  docker run -d --name=TrevVM -e PUID=1000 -e PGID=1000 --device=/dev/kvm --security-opt seccomp=unconfined -e TZ=Etc/UTC -e SUBFOLDER=/ -e TITLE=TrevVM -p 3000:3000 --shm-size=2gb -v $PWD/Save:/config --restart unless-stopped trevvm; ^
+  docker run -d --name=TrevVM -e PUID=1000 -e PGID=1000 --device=/dev/kvm -e PASSWORD=$TREVVM_PASSWORD -e TZ=Etc/UTC -e SUBFOLDER=/ -e TITLE=TrevVM -p 127.0.0.1:3000:3000 --shm-size=2gb -v $PWD/Save:/config --restart unless-stopped trevvm; ^
 else ^
-  docker run -d --name=TrevVM -e PUID=1000 -e PGID=1000 --security-opt seccomp=unconfined -e TZ=Etc/UTC -e SUBFOLDER=/ -e TITLE=TrevVM -p 3000:3000 --shm-size=2gb -v $PWD/Save:/config --restart unless-stopped trevvm; ^
+  docker run -d --name=TrevVM -e PUID=1000 -e PGID=1000 -e PASSWORD=$TREVVM_PASSWORD -e TZ=Etc/UTC -e SUBFOLDER=/ -e TITLE=TrevVM -p 127.0.0.1:3000:3000 --shm-size=2gb -v $PWD/Save:/config --restart unless-stopped trevvm; ^
 fi; ^
-echo Installation finished. Check the Ports tab next to the terminal."
+echo Installation finished. Check the Ports tab next to the terminal.; ^
+echo TrevVM desktop password: $TREVVM_PASSWORD"
 
 if errorlevel 1 (
     echo Installation failed. Check the output above.
