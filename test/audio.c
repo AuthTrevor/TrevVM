@@ -25,7 +25,7 @@ int main(void) {
 
     FILE *f = fopen("audio.wav", "wb");
     if (!f) {
-        perror("Could not create audio.wav");
+        perror("Failed to create audio.wav");
         return 1;
     }
 
