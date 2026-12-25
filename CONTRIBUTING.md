@@ -1,6 +1,7 @@
 # Contributing😄
 
 Contributions are welcome when they improve reliability, documentation, accessibility, and etc.
+
 ## Before contributing🤔
 
 1. Read the repository README, `SECURITY.md`, and `LICENSE`.
@@ -11,6 +12,7 @@ Contributions are welcome when they improve reliability, documentation, accessib
 ## Documentation changes✍️
 
 Prefer clear, reproducible instructions. Identify the affected file, host assumptions, required privileges, network dependencies, and rollback steps.
+
 ## Pull requests🫵
 
 A useful pull request includes:
@@ -24,4 +26,4 @@ A useful pull request includes:
 
 Contributions are expected to follow the repository's Apache License 2.0 terms unless a separate written agreement applies.
 
-###### (C) 2026-present <a href="https://github.com/AuthTrevor/TrevVM/"><b>TrevVM</b></a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+###### (C) 2027-present <a href="https://github.com/AuthTrevor/TrevVM/"><b>TrevVM</b></a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.

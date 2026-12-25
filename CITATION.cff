@@ -1,5 +1,5 @@
 cff-version: 1.2.2
-message: "If you use TrevVM, please cite it using the metadata in this file."
+message: "If you use (or are trying) TrevVM, please cite it using the metadata in this file."
 title: "TrevVM"
 abstract: "A KasmVNC-based Linux virtual machine environment designed to run through GitHub Codespaces."
 type: software
@@ -15,5 +15,5 @@ license: "Apache-2.0"
 keywords:
   - "KasmVNC"
   - "Linux"
-  - "virtual machine"
+  - "Virtual Machine"
   - "GitHub Codespaces"

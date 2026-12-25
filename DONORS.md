@@ -3,7 +3,9 @@ Some people have pre-bulit, public TrevVM's that are already installed and ready
 
 ## Current links
 
-#### Never enter any personal info, as this is public to the whole internet. You may need to be signed in BTW. THESE ARE ALSO POSSIBLY LOCKED OUT SO IT MAY NOT WORK.
+#### Never enter any personal info, as this is public to the whole internet. You may need to be signed in BTW. 
+
+(THESE ARE ALSO POSSIBLY LOCKED OUT SO THE LINK MAY NOT WORK.)
 
 > - TO START THE COMMAND IS: (Copy and Paste)
 
@@ -11,4 +13,7 @@ Some people have pre-bulit, public TrevVM's that are already installed and ready
 docker start TrevVM
 ```
 -----
-- 1. https://silver-giggle-jrgwq9rpq5w7hj7qp-3000.app.github.dev/
+
+
+-----
+###### (C) 2026-present <a href="https://github.com/AuthTrevor/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.

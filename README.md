@@ -17,7 +17,7 @@ We'll hunt down any issues or bugs to keep this service functioning properly.
 ##### Current Title: <a href="https://github.com/AuthTrevor/TrevVM/discussions/90">Roblox and Fortnite Gone</a>
 > The script hasn't worked correctly as it should, and we will disable the option to allow it because--
 
-#### View more <a href="https://github.com/AuthTrevor/TrevVM/discussions/90">here!</a>
+### View more <a href="https://github.com/AuthTrevor/TrevVM/discussions/90">here!</a>
 
 
 ## Installation 🔑
@@ -80,7 +80,8 @@ Well, why would you want to get interrupted by school blockers? We insure that o
 - <a href="https://github.com/AuthTrevor/TrevVM/wiki">Wiki</a>
 - <a href="https://github.com/AuthTrevor/TrevVM/fork">Fork - You need it to have a save state if you wanna make your own changes.</a>
 - <a href="https://github.com/AuthTrevor/TrevVM/discussions">Discussions</a>
-###### (C) 2026-present <a href="https://github.com/AuthTrevor/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
+
+###### (C) 2027-present <a href="https://github.com/AuthTrevor/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
 
 
 

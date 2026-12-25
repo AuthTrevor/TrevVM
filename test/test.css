@@ -1,0 +1,29 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+}
+
+h1 {
+  font-size: 1.25rem;
+  letter-spacing: 0.12em;
+}
+
+.status {
+  margin: 0.5rem 0;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.passed {
+  color: #16803c;
+}
+
+.failed {
+  color: #c62828;
+}
