@@ -80,6 +80,7 @@ Well, why would you want to get interrupted by school blockers? We insure that o
 - <a href="https://github.com/AuthTrevor/TrevVM/wiki">Wiki</a>
 - <a href="https://github.com/AuthTrevor/TrevVM/fork">Fork - You need it to have a save state if you wanna make your own changes.</a>
 - <a href="https://github.com/AuthTrevor/TrevVM/discussions">Discussions</a>
+
 ###### (C) 2027-present <a href="https://github.com/AuthTrevor/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
 
 
