@@ -12,3 +12,6 @@ docker start TrevVM
 ```
 -----
 
+
+-----
+###### (C) 2026-present <a href="https://github.com/AuthTrevor/TrevVM/">TrevVM</a> and its contributors. Always follow the rules and policies of the repo before making/create anything to/from the repo.
