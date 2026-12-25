@@ -3,7 +3,9 @@ Some people have pre-bulit, public TrevVM's that are already installed and ready
 
 ## Current links
 
-#### Never enter any personal info, as this is public to the whole internet. You may need to be signed in BTW. THESE ARE ALSO POSSIBLY LOCKED OUT SO IT MAY NOT WORK.
+#### Never enter any personal info, as this is public to the whole internet. You may need to be signed in BTW. 
+
+(THESE ARE ALSO POSSIBLY LOCKED OUT SO THE LINK MAY NOT WORK.)
 
 > - TO START THE COMMAND IS: (Copy and Paste)
 
