@@ -2,14 +2,15 @@
 
 <img src="images/main.png" alt="TrevVM logo" width="120">
 
+<div align="center">
+  
 <img alt="This image is blocked bruh." src="https://img.shields.io/badge/Docker%20Image-%20Working-blue"></img> <img alt="This one too like check your wifi." src="https://img.shields.io/badge/TrevVM-Functional-brightgreen"></img> <img alt="Welp." src="https://img.shields.io/badge/Services-Functional-Red"></img>
 
+</div>
 
-<div align="center"> 
-  
-  
-  # $\color{#0B1F4B}{\textsf{Trev}}\color{#66C7F2}{\textsf{VM}}$ 🖥 (run this in a deployed environment)
+<div align="center"> $\color{#0B1F4B}{\textsf{Trev}}\color{#66C7F2}{\textsf{VM}}$ 🖥 (run this in a deployed environment)
 
+</div>
 </h1>
 
   
