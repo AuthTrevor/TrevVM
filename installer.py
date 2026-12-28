@@ -17,8 +17,8 @@ Head="""
 > TrevVM (Powered by Linux - Codespaces)
 
 TrevVM is a Virtual Machine that...
-* Linux-Ran software
-* Gaming support
+* is Linux-Ran software
+* Has Gaming support
 * Has Windows app support
 * Has audio support
 * Can be ran on a deployed environment (with sufficent requriements)
