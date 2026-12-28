@@ -1,4 +1,4 @@
-# Images
+# images
 
 This folder contains image assets used by TrevVM documentation or the project interface.
 
