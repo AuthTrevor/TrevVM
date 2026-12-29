@@ -34,7 +34,7 @@ We'll hunt down any issues or bugs to keep this service functioning properly.
 
 </div>
 
-## Current Announcements 🤯
+# Current Announcements 🤯
 ##### We'll keep a post with more info in our discussions tab.
 
 ### Updated as of: 12-18-2026
@@ -44,6 +44,7 @@ We'll hunt down any issues or bugs to keep this service functioning properly.
 
 ### View more <a href="https://github.com/AuthTrevor/TrevVM/discussions/90">here!</a>
 
+-----
 
 ## Installation 🔑
 
