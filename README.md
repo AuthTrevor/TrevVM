@@ -1,15 +1,40 @@
+<h1 align="center">
+
 <img src="images/main.png" alt="TrevVM logo" width="120">
 
+<div align="center">
+  
+<img alt="This image is blocked bruh." src="https://img.shields.io/badge/Docker%20Image-%20Working-blue"></img> <img alt="This one too like check your wifi." src="https://img.shields.io/badge/TrevVM-Functional-brightgreen"></img> <img alt="Welp." src="https://img.shields.io/badge/Services-Functional-Red"></img>
 
-# $\color{#0B1F4B}{\textsf{Trev}}\color{#66C7F2}{\textsf{VM}}$ 🖥 (run this in a deployed environment)
+</div>
 
-Here at TrevVM we try to make everything simple and easy. This Easy-to-use Linux desktop is great to use for <b>heavily-restricted</b> access to certain things that appear blocked or unavailable. We use pull requests to make sure our code is safe, then commit the changes on branches, and it's very up-to-date. 
+<div align="center"> $\color{#0B1F4B}{\textsf{Trev}}\color{#66C7F2}{\textsf{VM}}$ 🖥 (run this in a deployed environment)
+
+</div>
+</h1>
+
+  
+  Here at TrevVM we try to make everything simple and easy. This Easy-to-use Linux desktop is great to use for <b>heavily-restricted</b> access to certain things that appear blocked or unavailable. 
+  
+  We use pull requests to make sure our code is safe, then commit the changes on branches, and it's very up-to-date. 
 
 We'll hunt down any issues or bugs to keep this service functioning properly.
 
 <b>We also use this to test features that can be added sooner in codespaces.</b>
 
-## Current Announcements 🤯
+-----
+
+<div align="center">
+  <i>Notable links to use</i>
+
+
+-----
+
+<a href="https://github.com/authtrevor/wiki/Security-and-Privacy%F0%9F%9B%A1%EF%B8%8F">Privacy Policy</a> *- - -* <a href="https://github.com/AuthTrevor/TrevVM/blob/9bcc79a/CODE_OF_CONDUCT.md">Code of Conduct (2.1)</a>
+
+</div>
+
+# Current Announcements 🤯
 ##### We'll keep a post with more info in our discussions tab.
 
 ### Updated as of: 12-18-2026
@@ -19,6 +44,7 @@ We'll hunt down any issues or bugs to keep this service functioning properly.
 
 ### View more <a href="https://github.com/AuthTrevor/TrevVM/discussions/90">here!</a>
 
+-----
 
 ## Installation 🔑
 
