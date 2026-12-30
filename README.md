@@ -73,7 +73,7 @@ chmod +x install.sh
 ```
 
 
-## Alternative Installation ⚙️
+## Alternative Installation (recommended)⚙️
 
 #### Click <a href="https://github.com/codespaces/">this</a> and click the blank template, then run the cmd above. 
 
