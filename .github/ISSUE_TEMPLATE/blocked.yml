@@ -12,10 +12,11 @@ body:
         If you are a maintainer, please be aware of making a blank issue (in case) is an option.
         
         If the issue is still present after 2 days after being reviewed, someone will have to reach out to you explaining what happened and when it will be resolved.
+      label: International Rules (for all issues)
       options:
-        - label: This is **NOT** a KasnVNC report. We are not a maintaining team regarding KasmVNC.
+        - label: This is **NOT** a KasmVNC report. We are not a maintaining team regarding KasmVNC.
           required: true
-        - label: This is not a support issue or a question. For support, questions, or help, visit our discussions
+        - label: This is not a exploitable hack, if it is, report them privately.
           required: true
         - label: You opened a discussions before this issue.
           required: true
