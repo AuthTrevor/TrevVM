@@ -30,7 +30,7 @@ We'll hunt down any issues or bugs to keep this service functioning properly.
 
 -----
 
-<a href="https://github.com/authtrevor/wiki/Security-and-Privacy%F0%9F%9B%A1%EF%B8%8F">Privacy Policy</a> *- - -* <a href="https://github.com/AuthTrevor/TrevVM/blob/9bcc79a/CODE_OF_CONDUCT.md">Code of Conduct (2.1)</a>
+<a href="https://github.com/authtrevor/trevvm/wiki/Security-and-Privacy%F0%9F%9B%A1%EF%B8%8F">Privacy Policy</a> *- - -* <a href="https://github.com/AuthTrevor/TrevVM/blob/9bcc79a/CODE_OF_CONDUCT.md">Code of Conduct (2.1)</a>
 
 </div>
 
