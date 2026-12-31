@@ -13,9 +13,9 @@ body:
         
         If the issue is still present after 2 days after being reviewed, someone will have to reach out to you explaining what happened and when it will be resolved.
       options:
-        - label: This is **NOT** a KasnVNC report. We are not a maintaining team regarding KasmVNC.
+        - label: This is **NOT** a KasmVNC report. We are not a maintaining team regarding KasmVNC.
           required: true
-        - label: This is not a support issue or a question. For support, questions, or help, visit our discussions
+        - label: This is not a exploitable hack, if it is, report them privately.
           required: true
         - label: You opened a discussions before this issue.
           required: true
@@ -41,7 +41,7 @@ body:
   - type: textarea
     attributes:
       label: A specific place where the issue occurs.
-      description: "Clicking fields, apps, desktop enviromnts,"
+      description: "Clicking fields, apps, desktop enviroments,"
       render: text
     validations:
       required: true
@@ -73,7 +73,7 @@ body:
     attributes:
       label: Additional information
       placeholder: |
-        Anything else? Even a lil bit can help a lot.
+        Anything else? Even a little bit can help a lot.
       render: text
     validations:
       required: false
